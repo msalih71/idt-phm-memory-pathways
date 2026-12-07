@@ -1,0 +1,34 @@
+{
+  "records": 6324,
+  "first": "2004-03-04 09:27:46",
+  "at_4448": "2004-04-04 19:01:57",
+  "last": "2004-04-18 02:42:55",
+  "max_abs": {
+    "bearing_1": {
+      "crest_max": 1.3677601273798246e-09,
+      "impulse_mean": 2.1277752892956414e-09,
+      "kurtosis_max": 9.761080832504376e-13,
+      "kurtosis_bias_correction": true
+    },
+    "bearing_2": {
+      "crest_max": 8.995661993083104e-10,
+      "impulse_mean": 1.1746279504620816e-09,
+      "kurtosis_max": 7.349676423018536e-13,
+      "kurtosis_bias_correction": true
+    },
+    "bearing_3": {
+      "crest_max": 4.451117252557424e-10,
+      "impulse_mean": 5.216300724697476e-10,
+      "kurtosis_max": 7.918110611626616e-13,
+      "kurtosis_bias_correction": true
+    },
+    "bearing_4": {
+      "crest_max": 1.460467302649704e-09,
+      "impulse_mean": 2.4531652265125103e-09,
+      "kurtosis_max": 8.495426584431698e-13,
+      "kurtosis_bias_correction": true
+    }
+  },
+  "rar_sha256": "01e9ec83c6c55adc0300a20003a261f9a2ac2b714aae4984050325e589252bc8",
+  "reference_manifest_rows_exact": 6324
+}

@@ -19,6 +19,10 @@ Release **v2026.10.16**: https://github.com/msalih71/idt-phm-memory-pathways/rel
 
 Raw waveform archives and the personal Arabic manuscript translation are not redistributed. The current journal submission PDF and author declaration are not included in these public downloads. No paper DOI or journal publication is claimed.
 
+## Verified reproduction and waveform checks
+
+The [December verification directory](reproduction/verification_20261207) documents a fresh run using the [versioned Zenodo deposit](https://doi.org/10.5281/zenodo.23618598). It includes scripts and validation summaries for new downloads of NASA IMS Set 3 and the UPB measurements used in the processing sensitivity analysis.
+
 ## Quick reproduction
 
 ```bash
